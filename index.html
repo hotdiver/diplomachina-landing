@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiplomaChina - Study in China Made Simple</title>
+  <meta name="description" content="Your gateway to Chinese universities. Get expert guidance for your study abroad journey in China.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Favicon (add your own later) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            },
+            accent: {
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-bg {
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+    }
+    .hero-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+<body class="font-sans antialiased text-gray-900">
+  
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <!-- Logo -->
+        <div class="flex items-center space-x-2">
+          <span class="text-2xl">🎓</span>
+          <span class="text-xl font-bold text-primary-800">DiplomaChina</span>
+        </div>
+        
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#features" class="text-gray-600 hover:text-primary-600 transition">Features</a>
+          <a href="#how-it-works" class="text-gray-600 hover:text-primary-600 transition">How It Works</a>
+          <a href="#programs" class="text-gray-600 hover:text-primary-600 transition">Programs</a>
+          <a href="#contact" class="text-gray-600 hover:text-primary-600 transition">Contact</a>
+        </div>
+        
+        <!-- CTA Buttons -->
+        <div class="flex items-center space-x-4">
+          <a href="https://app.diplomachina.org" class="hidden sm:inline-flex text-primary-600 hover:text-primary-700 font-medium">
+            Sign In
+          </a>
+          <a href="https://app.diplomachina.org/register" class="bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg font-medium transition shadow-sm">
+            Get Started
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="gradient-bg hero-pattern pt-32 pb-20 md:pt-40 md:pb-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white mb-6 leading-tight">
+          Study in China<br class="hidden sm:block"> Made Simple
+        </h1>
+        <p class="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
+          Your gateway to world-class Chinese universities. Expert guidance from application to admission.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
+          <a href="#contact" class="w-full sm:w-auto bg-white text-primary-700 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-50 transition shadow-lg">
+            Start Your Journey
+          </a>
+          <a href="#how-it-works" class="w-full sm:w-auto bg-primary-700/30 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-primary-700/50 transition border border-white/20">
+            Learn More
+          </a>
+        </div>
+        
+        <!-- Trust Indicators -->
+        <div class="mt-12 flex flex-wrap justify-center items-center gap-8 text-blue-100">
+          <div class="flex items-center space-x-2">
+            <span class="text-2xl">🏫</span>
+            <span>200+ Partner Universities</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span class="text-2xl">🌍</span>
+            <span>Students from 50+ Countries</span>
+          </div>
+          <div class="flex items-center space-x-2">
+            <span class="text-2xl">✅</span>
+            <span>95% Success Rate</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose DiplomaChina?</h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          We simplify the complex process of studying in China
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Feature 1 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <div class="w-14 h-14 bg-primary-100 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-3xl">🤖</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">AI-Powered Guidance</h3>
+          <p class="text-gray-600">
+            Get instant answers to your questions 24/7. Our AI assistant speaks your language and knows Chinese universities inside out.
+          </p>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <div class="w-14 h-14 bg-green-100 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-3xl">📋</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Streamlined Applications</h3>
+          <p class="text-gray-600">
+            One platform for all your documents. Track your application status in real-time and never miss a deadline.
+          </p>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <div class="w-14 h-14 bg-amber-100 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-3xl">🎯</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Perfect Match</h3>
+          <p class="text-gray-600">
+            Find the right university and program based on your goals, budget, and qualifications.
+          </p>
+        </div>
+        
+        <!-- Feature 4 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <div class="w-14 h-14 bg-purple-100 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-3xl">💰</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Scholarship Support</h3>
+          <p class="text-gray-600">
+            Access exclusive scholarships and financial aid opportunities. We help you find funding for your studies.
+          </p>
+        </div>
+        
+        <!-- Feature 5 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <div class="w-14 h-14 bg-red-100 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-3xl">✈️</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Visa Assistance</h3>
+          <p class="text-gray-600">
+            Navigate the visa process with confidence. We guide you through every step from application to approval.
+          </p>
+        </div>
+        
+        <!-- Feature 6 -->
+        <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition">
+          <div class="w-14 h-14 bg-blue-100 rounded-xl flex items-center justify-center mb-6">
+            <span class="text-3xl">🤝</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Local Support</h3>
+          <p class="text-gray-600">
+            Arrive in China with peace of mind. Airport pickup, accommodation, and ongoing support throughout your studies.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">How It Works</h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Your journey to China in 4 simple steps
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-4 gap-8">
+        <!-- Step 1 -->
+        <div class="text-center">
+          <div class="w-16 h-16 bg-primary-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+            1
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Chat With Us</h3>
+          <p class="text-gray-600">
+            Tell us about your goals. Our AI assistant will help you explore options.
+          </p>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="text-center">
+          <div class="w-16 h-16 bg-primary-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+            2
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Get Matched</h3>
+          <p class="text-gray-600">
+            Receive personalized university and program recommendations.
+          </p>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="text-center">
+          <div class="w-16 h-16 bg-primary-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+            3
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Apply</h3>
+          <p class="text-gray-600">
+            Submit your application with our step-by-step guidance.
+          </p>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="text-center">
+          <div class="w-16 h-16 bg-primary-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6">
+            4
+          </div>
+          <h3 class="text-xl font-semibold mb-3">Start Your Journey</h3>
+          <p class="text-gray-600">
+            Get your acceptance letter and prepare for China!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Popular Programs</h2>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Explore degree programs taught in English and Chinese
+        </p>
+      </div>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">💼</span>
+          <h3 class="font-semibold mb-2">Business & MBA</h3>
+          <p class="text-sm text-gray-500">50+ programs</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">💻</span>
+          <h3 class="font-semibold mb-2">Engineering & IT</h3>
+          <p class="text-sm text-gray-500">80+ programs</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">⚕️</span>
+          <h3 class="font-semibold mb-2">Medicine & Health</h3>
+          <p class="text-sm text-gray-500">40+ programs</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">🎨</span>
+          <h3 class="font-semibold mb-2">Arts & Design</h3>
+          <p class="text-sm text-gray-500">30+ programs</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">📚</span>
+          <h3 class="font-semibold mb-2">Chinese Language</h3>
+          <p class="text-sm text-gray-500">100+ programs</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">⚖️</span>
+          <h3 class="font-semibold mb-2">Law & Politics</h3>
+          <p class="text-sm text-gray-500">25+ programs</p>
+        </div>
+        <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">🔬</span>
+          <h3 class="font-semibold mb-2">Science & Research</h3>
+          <p class="text-sm text-gray-500">60+ programs</p>
+        </div>
+        <a href="programs.html" class="block bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition cursor-pointer">
+          <span class="text-4xl mb-4 block">🎓</span>
+          <h3 class="font-semibold mb-2">View All Programs</h3>
+          <p class="text-sm text-primary-600">500+ total →</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="contact" class="py-20 gradient-bg hero-pattern">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Ready to Start Your Journey?</h2>
+      <p class="text-xl text-blue-100 mb-8">
+        Chat with our AI assistant now or create an account to get personalized guidance.
+      </p>
+      <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4">
+        <button onclick="openChat()" class="w-full sm:w-auto bg-white text-primary-700 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-50 transition shadow-lg">
+          💬 Chat Now
+        </button>
+        <a href="https://app.diplomachina.org/register" class="w-full sm:w-auto bg-primary-700/30 text-white px-8 py-4 rounded-xl font-semibold text-lg hover:bg-primary-700/50 transition border border-white/20">
+          Create Account
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <span class="text-2xl">🎓</span>
+            <span class="text-xl font-bold text-white">DiplomaChina</span>
+          </div>
+          <p class="text-sm">
+            Your trusted partner for studying in China. Connecting students with world-class universities since 2024.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#features" class="hover:text-white transition">Features</a></li>
+            <li><a href="#how-it-works" class="hover:text-white transition">How It Works</a></li>
+            <li><a href="#programs" class="hover:text-white transition">Programs</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Resources</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white transition">Scholarship Guide</a></li>
+            <li><a href="#" class="hover:text-white transition">Visa Information</a></li>
+            <li><a href="#" class="hover:text-white transition">University Rankings</a></li>
+            <li><a href="#" class="hover:text-white transition">Student Stories</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li>📧 contact@diplomachina.com</li>
+            <li>💬 Chat with us 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 text-sm text-center">
+        <p>&copy; 2024 DiplomaChina. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chat Widget Container -->
+  <div id="chat-widget-container"></div>
+  
+  <!-- Chat Widget Script -->
+  <script src="js/chat-widget.js"></script>
+  <script>
+    // Initialize chat widget with your configuration
+    // IMPORTANT: Replace with your actual values after creating the ally
+    DiplomaChat.init({
+      supabaseUrl: 'https://tbbomhtxmabixxnutiyo.supabase.co',
+      supabaseAnonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRiYm9taHR4bWFiaXh4bnV0aXlvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM3MDQyMzMsImV4cCI6MjA3OTI4MDIzM30.oSJu3ur4O_zdQ2gjz-XQHFq6-UtnOLNq4ksVzzmgEdw',
+      allyId: 'd3059928-e14f-4e8b-a745-dd8a2cc5482b'
+    });
+    
+    // Function to open chat from CTA button
+    function openChat() {
+      DiplomaChat.open();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DiplomaChina Programs - Explore 100 Study Options</title>
+  <meta name="description" content="Explore 100 sample programs across business, engineering, medicine, arts, and more. Find your best-fit study option in China.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            },
+            accent: {
+              500: '#f59e0b',
+              600: '#d97706',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .gradient-bg {
+      background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+    }
+    .hero-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+  </style>
+</head>
+<body class="font-sans antialiased text-gray-900 bg-gray-50">
+  <nav class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm z-50 border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <a href="index.html" class="flex items-center space-x-2">
+          <span class="text-2xl">🎓</span>
+          <span class="text-xl font-bold text-primary-800">DiplomaChina</span>
+        </a>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="index.html#features" class="text-gray-600 hover:text-primary-600 transition">Features</a>
+          <a href="index.html#how-it-works" class="text-gray-600 hover:text-primary-600 transition">How It Works</a>
+          <a href="programs.html" class="text-primary-700 font-semibold">Programs</a>
+          <a href="index.html#contact" class="text-gray-600 hover:text-primary-600 transition">Contact</a>
+        </div>
+        <div class="flex items-center space-x-4">
+          <a href="https://app.diplomachina.org" class="hidden sm:inline-flex text-primary-600 hover:text-primary-700 font-medium">Sign In</a>
+          <a href="https://app.diplomachina.org/register" class="bg-primary-600 hover:bg-primary-700 text-white px-4 py-2 rounded-lg font-medium transition shadow-sm">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section class="gradient-bg hero-pattern pt-28 pb-14 md:pt-36 md:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <p class="inline-flex items-center rounded-full bg-white/20 px-4 py-1.5 text-sm font-medium text-white mb-5">
+        Curated discovery catalog
+      </p>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Explore Featured Programs</h1>
+      <p class="text-lg md:text-xl text-blue-100 max-w-3xl mx-auto">
+        Discover program ideas across top fields. Use these sample cards as your study planning shortlist.
+      </p>
+    </div>
+  </section>
+
+  <main class="py-12 md:py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 bg-white rounded-2xl shadow-sm border border-gray-100 p-5 md:p-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div>
+            <h2 class="text-2xl font-bold text-gray-900">Programs Directory</h2>
+            <p class="text-gray-600 mt-1">20 curated programs from your live dataset, hardcoded for POC.</p>
+          </div>
+          <a href="index.html#contact" class="inline-flex justify-center bg-primary-600 hover:bg-primary-700 text-white px-5 py-2.5 rounded-lg font-medium transition">
+            Talk to an Advisor
+          </a>
+        </div>
+      </div>
+
+      <div id="programGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6"></div>
+    </div>
+  </main>
+
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <span class="text-2xl">🎓</span>
+            <span class="text-xl font-bold text-white">DiplomaChina</span>
+          </div>
+          <p class="text-sm">
+            Your trusted partner for studying in China. Explore, compare, and shortlist programs in one place.
+          </p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Explore</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="programs.html" class="hover:text-white transition">Programs</a></li>
+            <li><a href="index.html#features" class="hover:text-white transition">Features</a></li>
+            <li><a href="index.html#how-it-works" class="hover:text-white transition">How It Works</a></li>
+            <li><a href="index.html#contact" class="hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Account</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="https://app.diplomachina.org" class="hover:text-white transition">Sign In</a></li>
+            <li><a href="https://app.diplomachina.org/register" class="hover:text-white transition">Get Started</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li>📧 contact@diplomachina.com</li>
+            <li>💬 Chat with us 24/7</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 text-sm text-center">
+        <p>&copy; 2024 DiplomaChina. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const programs = [
+      { code: 'BM260005U0924', program_name: 'Cell Biology', degree: 'master', duration: '3年', teaching_language: 'Bilingual', intake_seasons: ['2026 autumn'], tuition_fee_min: '35000', school_name_cn: '南京医科大学', school_name_en: 'Nanjing Medical University', city_name_cn: '南京市', city_name_en: 'Nanjing' },
+      { code: 'CB260009U1119', program_name: 'Electrical Engineering and Automation', degree: 'bachelor', duration: '4 years', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '15000RMB/year', school_name_cn: '巢湖学院', school_name_en: 'Chaohu University', city_name_cn: '合肥市', city_name_en: 'Hefei' },
+      { code: 'CM260023U0702', program_name: 'Mechanics', degree: 'master', duration: '3年', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '28000', school_name_cn: '哈尔滨工业大学', school_name_en: 'Harbin Institute of Technology', city_name_cn: '哈尔滨市', city_name_en: 'Harbin' },
+      { code: 'CB260001U1861', program_name: 'Mechanical Design Manufacturing and Automation', degree: 'bachelor', duration: '4年', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '30000', school_name_cn: '哈尔滨工业大学（深圳）', school_name_en: 'Harbin Institute of Technology, Shenzhen', city_name_cn: '深圳市', city_name_en: 'Shenzhen' },
+      { code: 'EB260012U1016', program_name: 'Art and Design', degree: 'bachelor', duration: '4 years', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '18000RMB/year', school_name_cn: '中国计量大学', school_name_en: 'China Jiliang University', city_name_cn: '杭州市', city_name_en: 'Hangzhou' },
+      { code: 'EM260004U0107', program_name: 'Information and Communication Engineering', degree: 'master', duration: '2-3years', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '37600', school_name_cn: '北京科技大学', school_name_en: 'University of Science and Technology Beijing', city_name_cn: '北京市', city_name_en: 'Beijing' },
+      { code: 'BB260002U0926', program_name: 'International Education in Chinese', degree: 'bachelor', duration: '4年', teaching_language: 'Bilingual', intake_seasons: ['2026 autumn'], tuition_fee_min: '14000', school_name_cn: '江苏师范大学', school_name_en: 'Jiangsu Normal University', city_name_cn: '徐州市', city_name_en: 'Xuzhou' },
+      { code: 'CB260028U1024', program_name: 'Film and Television Photography and Production', degree: 'bachelor', duration: '4 years', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '18000RMB/year', school_name_cn: '浙江传媒学院', school_name_en: 'Communication University of Zhejiang', city_name_cn: '杭州市', city_name_en: 'Hangzhou' },
+      { code: 'EM260015U0702', program_name: 'Business Administration', degree: 'master', duration: '2年', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '34000', school_name_cn: '哈尔滨工业大学', school_name_en: 'Harbin Institute of Technology', city_name_cn: '哈尔滨市', city_name_en: 'Harbin' },
+      { code: 'CD260017U0107', program_name: '信息与通信工程', degree: 'doctor', duration: '3-5 years', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '41600', school_name_cn: '北京科技大学', school_name_en: 'University of Science and Technology Beijing', city_name_cn: '北京市', city_name_en: 'Beijing' },
+      { code: 'CM260004U0702', program_name: 'Sociology', degree: 'master', duration: '2年', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '28000', school_name_cn: '哈尔滨工业大学', school_name_en: 'Harbin Institute of Technology', city_name_cn: '哈尔滨市', city_name_en: 'Harbin' },
+      { code: 'EB260004U1004', program_name: 'Environmental Engineering', degree: 'bachelor', duration: '4年', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '18800', school_name_cn: '浙江工业大学', school_name_en: 'Zhejiang University of Technology', city_name_cn: '杭州市', city_name_en: 'Hangzhou' },
+      { code: 'ED260002U0702', program_name: 'Materials Science and Engineering', degree: 'doctor', duration: '4 years', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '42,000', school_name_cn: '哈尔滨工业大学', school_name_en: 'Harbin Institute of Technology', city_name_cn: '哈尔滨市', city_name_en: 'Harbin' },
+      { code: 'CB260005U1004', program_name: 'Polymer Materials and Engineering', degree: 'bachelor', duration: '4年', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '16200', school_name_cn: '浙江工业大学', school_name_en: 'Zhejiang University of Technology', city_name_cn: '杭州市', city_name_en: 'Hangzhou' },
+      { code: 'BM260001U0928', program_name: '数学', degree: 'master', duration: '3年', teaching_language: 'Bilingual', intake_seasons: ['2026 autumn'], tuition_fee_min: '25000', school_name_cn: '南通大学', school_name_en: 'Nantong University', city_name_cn: '南通市', city_name_en: 'Nantong' },
+      { code: 'CB260032U0107', program_name: '车辆工程', degree: 'bachelor', duration: '4 years', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '23300', school_name_cn: '北京科技大学', school_name_en: 'University of Science and Technology Beijing', city_name_cn: '北京市', city_name_en: 'Beijing' },
+      { code: 'EB260005U1004', program_name: 'Mechanical Engineering', degree: 'bachelor', duration: '4年', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '18800', school_name_cn: '浙江工业大学', school_name_en: 'Zhejiang University of Technology', city_name_cn: '杭州市', city_name_en: 'Hangzhou' },
+      { code: 'EM260001U1017', program_name: 'Intelligent Manufacturing and control Engineering', degree: 'master', duration: '2.5 years', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '25000', school_name_cn: '浙江科技大学', school_name_en: 'Zhejiang University of Science & Technology', city_name_cn: '杭州市', city_name_en: 'Hangzhou' },
+      { code: 'CM260014U0108', program_name: 'Control Science and Engineering', degree: 'master', duration: '3', teaching_language: 'Chinese', intake_seasons: ['2026 autumn'], tuition_fee_min: '29000', school_name_cn: '中国石油大学（北京）', school_name_en: 'China University of Petroleum, Beijing', city_name_cn: '北京市', city_name_en: 'Beijing' },
+      { code: 'ED260004U1008', program_name: 'Basics of Integration of Chinese and Western Medicines (Academic Degree)', degree: 'doctor', duration: '4年', teaching_language: 'English', intake_seasons: ['2026 autumn'], tuition_fee_min: '52000', school_name_cn: '浙江中医药大学', school_name_en: 'Zhejiang Chinese Medical University', city_name_cn: '杭州市', city_name_en: 'Hangzhou' }
+    ];
+
+    const degreeLabel = {
+      bachelor: 'Bachelor',
+      master: 'Master',
+      doctor: 'Doctor'
+    };
+    const iconByDegree = {
+      bachelor: '🎓',
+      master: '📘',
+      doctor: '🧪'
+    };
+
+    function cardHtml(program) {
+      const intake = (program.intake_seasons || []).join(', ') || 'TBD';
+      const tuition = program.tuition_fee_min || 'TBD';
+      return `
+        <article class="bg-white rounded-2xl shadow-sm hover:shadow-md transition border border-gray-100 p-5">
+          <div class="flex items-start justify-between mb-4">
+            <span class="text-3xl">${iconByDegree[program.degree] || '📚'}</span>
+            <span class="text-xs font-semibold uppercase tracking-wide text-primary-700 bg-primary-50 px-2.5 py-1 rounded-full">
+              ${degreeLabel[program.degree] || program.degree}
+            </span>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 leading-snug mb-1">${program.program_name}</h3>
+          <p class="text-sm text-gray-600 mb-1">${program.school_name_en}</p>
+          <p class="text-xs text-gray-500 mb-4">${program.city_name_en} / ${program.city_name_cn}</p>
+          <dl class="space-y-2 text-sm">
+            <div class="flex justify-between gap-3">
+              <dt class="text-gray-500">Code</dt>
+              <dd class="font-medium text-gray-800">${program.code}</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-gray-500">Language</dt>
+              <dd class="font-medium text-gray-800">${program.language}</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-gray-500">Duration</dt>
+              <dd class="font-medium text-gray-800">${program.duration}</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-gray-500">Intake</dt>
+              <dd class="font-medium text-gray-800">${intake}</dd>
+            </div>
+            <div class="flex justify-between gap-3">
+              <dt class="text-gray-500">Tuition / year</dt>
+              <dd class="font-semibold text-primary-700">${tuition}</dd>
+            </div>
+          </dl>
+        </article>
+      `;
+    }
+    document.getElementById('programGrid').innerHTML = programs.map(cardHtml).join('');
+  </script>
+</body>
+</html>
